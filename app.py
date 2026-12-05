@@ -325,8 +325,7 @@ elif page == "Données et exploration":
             plt.close(fig)
 
         st.caption(
-            "Les courbes facilitent la lecture des tendances. Ces relations sont "
-            "des associations observées dans le dataset et ne prouvent pas une causalité."
+            "Les courbes facilitent la lecture des tendances. Ces relations sont des associations observées dans le dataset et ne prouvent pas une causalité."
         )
 
         st.subheader("Autre relation : distance et délai de réservation")
